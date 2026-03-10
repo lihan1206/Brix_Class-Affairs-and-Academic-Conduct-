@@ -1,0 +1,143 @@
+:root {
+  /* 品牌色 - 更加稳重专业的蓝色 */
+  --el-color-primary: #0056b3; /* 深蓝 */
+  --el-color-primary-light-3: #4da4e0;
+  --el-color-primary-light-5: #80c0ef;
+  --el-color-primary-light-7: #b3dcf7;
+  --el-color-primary-light-9: #e6f3fc;
+  --el-color-primary-dark-2: #003d80;
+
+  /* 辅助色 */
+  --el-color-success: #28a745;
+  --el-color-warning: #ffc107;
+  --el-color-danger: #dc3545;
+  --el-color-info: #17a2b8;
+
+  /* 背景色 */
+  --bg-color: #f4f6f9; /* 浅灰背景，护眼且专业 */
+  --bg-color-page: #ffffff;
+  --bg-color-overlay: #ffffff;
+
+  /* 文本色 */
+  --text-color-primary: #2c3e50; /* 深灰蓝，比纯黑更柔和 */
+  --text-color-regular: #596e82;
+  --text-color-secondary: #8c9aa9;
+  --text-color-placeholder: #b8c2cc;
+
+  /* 边框色 */
+  --border-color: #dbe2e8;
+  --border-color-light: #eef2f5;
+
+  /* 字体规范 */
+  --font-family: 'Inter', 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+  --font-size-large: 18px;
+  --font-size-medium: 16px;
+  --font-size-base: 14px;
+  --font-size-small: 12px;
+
+  /* 间距与圆角 */
+  --spacing-base: 20px;
+  --spacing-small: 10px;
+  --padding-base: 24px;
+  --border-radius-base: 6px;
+  --border-radius-small: 4px;
+
+  /* Header */
+  --header-height: 60px;
+  --header-bg: #ffffff;
+  --header-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+  /* Sidebar */
+  --sidebar-width: 240px;
+  --sidebar-width-collapsed: 64px;
+  --sidebar-bg: #001529; /* 深色侧边栏 */
+  --sidebar-text-color: #a6adb4;
+  --sidebar-text-active: #ffffff;
+  --sidebar-bg-active: #1890ff;
+
+  /* Dashboard Icons */
+  --dashboard-icon-blue-bg: #e6f7ff;
+  --dashboard-icon-blue-color: #1890ff;
+  --dashboard-icon-green-bg: #f6ffed;
+  --dashboard-icon-green-color: #52c41a;
+  --dashboard-icon-orange-bg: #fff7e6;
+  --dashboard-icon-orange-color: #fa8c16;
+  --dashboard-icon-purple-bg: #f9f0ff;
+  --dashboard-icon-purple-color: #722ed1;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Element Plus 覆盖 */
+.el-card {
+  border: none !important;
+  border-radius: var(--border-radius-base) !important;
+  box-shadow: 0 1px 4px rgba(0,21,41,0.08) !important;
+  transition: box-shadow 0.3s;
+}
+.el-card:hover {
+  box-shadow: 0 4px 16px rgba(0,21,41,0.12) !important;
+}
+
+.el-button {
+  border-radius: var(--border-radius-small);
+  font-weight: 500;
+}
+.el-button--primary {
+  --el-button-bg-color: var(--el-color-primary);
+  --el-button-border-color: var(--el-color-primary);
+  --el-button-hover-bg-color: var(--el-color-primary-light-3);
+  --el-button-hover-border-color: var(--el-color-primary-light-3);
+}
+
+/* 布局工具类 */
+.tab-content-padding {
+  padding: var(--padding-base);
+}
+
+.page-container {
+  padding: var(--padding-base);
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 动画 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
